@@ -12,7 +12,7 @@ A computer vision system that watches a factory CCTV conveyor belt feed and repo
 
 | File | Purpose |
 | :--- | :--- |
-| [`train.ipynb`](train.ipynb) | Prepares `dataset_recycle` (plus 80 synthetic multi-object/touching-object samples) and fine-tunes YOLO11n into `conveyor_best.pt`. |
+
 | [`conveyor_sim.py`](conveyor_sim.py) | Simulates a realistic 480×640 CCTV conveyor feed (`conveyor_feed.mp4`) and ground truth (`conveyor_gt.json`) with touching objects, belt stops, and changing light. |
 | [`conveyor_monitor.py`](conveyor_monitor.py) | Real-time detection, multi-object tracking, tripwire counting, and illumination-invariant belt speed estimation with a live HUD. |
 | [`verify_conveyor.py`](verify_conveyor.py) | Runs `conveyor_monitor.py` on `conveyor_feed.mp4`, compares against `conveyor_gt.json`, and saves annotated snapshots (`out_touching.jpg`, `out_stopped.jpg`, `out_lighting.jpg`). |
