@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated training artifacts & base weights
+runs/
+yolo_dataset/
+yolo11n.pt
+
+# Generated video & telemetry outputs (reproducible via conveyor_sim.py / verify_conveyor.py)
+*.mp4
+conveyor_gt.json
+conveyor_telemetry.json
